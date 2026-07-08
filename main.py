@@ -4,7 +4,7 @@ import uuid
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 
-EMAIL = "YOUR_EMAIL"
+EMAIL = "26ds1000002@ds.study.iitm.ac.in"
 ALLOWED_ORIGIN = "https://dash-qp9yni.example.com"
 
 app = FastAPI()
